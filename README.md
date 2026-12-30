@@ -1,0 +1,2 @@
+# WHY-DOES-SMALL-DISPLAYS-HURT-EYES-MORE-THAN-BIG-ONES
+why bruh its not logic
